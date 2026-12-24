@@ -16,7 +16,7 @@ function getStage(elapsed: number): Stage {
 export default function FitBotIntro() {
   const [visible, setVisible] = useState(true);
   const [elapsed, setElapsed] = useState(0);
-  const startRef = useRef<number>(Date.now());
+  const startRef = useRef<number>(0);
   const rafRef = useRef<number | null>(null);
 
   const finish = useCallback(() => {
