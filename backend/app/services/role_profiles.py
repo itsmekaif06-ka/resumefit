@@ -1,0 +1,217 @@
+﻿ROLE_PROFILES = {
+    # ================= SOFTWARE / IT =================
+    "Frontend Developer": {
+        "required": {"javascript": 1.0, "react": 1.0, "html": 0.8, "css": 0.8, "typescript": 0.7},
+        "nice": {"next.js": 0.6, "tailwind": 0.4, "testing": 0.5, "git": 0.5, "redux": 0.4},
+        "project_keywords": ["ui", "component", "responsive", "frontend", "web app", "dashboard", "react"],
+    },
+    "Backend Developer": {
+        "required": {"python": 1.0, "sql": 0.9, "api": 0.9, "database": 0.8, "node.js": 0.7},
+        "nice": {"fastapi": 0.6, "docker": 0.6, "redis": 0.5, "postgresql": 0.6, "authentication": 0.5, "rest": 0.5},
+        "project_keywords": ["api", "server", "database", "backend", "rest", "auth", "endpoint"],
+    },
+    "Full-Stack Developer": {
+        "required": {"javascript": 0.9, "react": 0.8, "python": 0.7, "sql": 0.8, "api": 0.8, "html": 0.6, "css": 0.6},
+        "nice": {"docker": 0.5, "git": 0.5, "typescript": 0.6, "next.js": 0.5, "authentication": 0.5},
+        "project_keywords": ["full stack", "fullstack", "end-to-end", "deployed", "web app", "dashboard"],
+    },
+    "Data Analyst": {
+        "required": {"sql": 1.0, "python": 0.8, "excel": 0.8, "pandas": 0.8, "visualization": 0.7},
+        "nice": {"power bi": 0.5, "tableau": 0.5, "statistics": 0.6, "numpy": 0.5, "matplotlib": 0.4},
+        "project_keywords": ["analysis", "dashboard", "report", "insight", "dataset", "sql", "kpi"],
+    },
+    "ML/AI Engineer": {
+        "required": {"python": 1.0, "machine learning": 1.0, "pytorch": 0.8, "tensorflow": 0.7, "numpy": 0.7, "pandas": 0.7},
+        "nice": {"deep learning": 0.7, "nlp": 0.7, "llm": 0.6, "docker": 0.5, "mlops": 0.5, "scikit-learn": 0.6},
+        "project_keywords": ["model", "training", "neural", "prediction", "classification", "llm", "ml", "dataset"],
+    },
+    "DevOps/Cloud Engineer": {
+        "required": {"linux": 0.9, "docker": 1.0, "kubernetes": 0.8, "aws": 0.8, "ci/cd": 0.9},
+        "nice": {"terraform": 0.6, "jenkins": 0.5, "monitoring": 0.5, "bash": 0.6, "github actions": 0.5, "azure": 0.5},
+        "project_keywords": ["deployment", "pipeline", "infrastructure", "container", "cloud", "ci", "cd"],
+    },
+    "QA/Automation Engineer": {
+        "required": {"testing": 1.0, "selenium": 0.8, "pytest": 0.7, "automation": 0.9, "javascript": 0.5},
+        "nice": {"cypress": 0.5, "playwright": 0.5, "api testing": 0.6, "postman": 0.5, "jest": 0.4},
+        "project_keywords": ["test", "qa", "automation", "bug", "selenium", "coverage", "regression"],
+    },
+    "Mobile Developer": {
+        "required": {"flutter": 0.9, "react native": 0.9, "android": 0.8, "ios": 0.7, "dart": 0.7, "kotlin": 0.7, "swift": 0.7},
+        "nice": {"firebase": 0.5, "api": 0.5, "mobile ui": 0.5, "play store": 0.4},
+        "project_keywords": ["mobile app", "android", "ios", "flutter", "react native", "app store", "mobile"],
+    },
+    "Cybersecurity Analyst": {
+        "required": {"cybersecurity": 1.0, "network security": 0.9, "penetration testing": 0.8, "linux": 0.7, "siem": 0.7},
+        "nice": {"wireshark": 0.5, "burp suite": 0.5, "owasp": 0.6, "cryptography": 0.5, "firewall": 0.5, "soc": 0.5},
+        "project_keywords": ["security", "vulnerability", "pentest", "audit", "threat", "encryption", "malware"],
+    },
+    # ================= MECHANICAL =================
+    "Mechanical Design Engineer (CAD/CAE)": {
+        "required": {"solidworks": 1.0, "autocad": 0.9, "catia": 0.8, "ansys": 0.8, "cad": 0.9, "fea": 0.7},
+        "nice": {"creo": 0.6, "fusion 360": 0.6, "cfd": 0.6, "gd&t": 0.6, "3d printing": 0.5, "matlab": 0.4},
+        "project_keywords": ["design", "model", "cad", "simulation", "thermal", "stress", "prototype", "mechanism"],
+    },
+    "Manufacturing/Production Engineer": {
+        "required": {"manufacturing": 1.0, "lean manufacturing": 0.8, "cnc": 0.8, "quality control": 0.8, "six sigma": 0.7},
+        "nice": {"kaizen": 0.5, "solidworks": 0.5, "autocad": 0.5, "production planning": 0.6, "gd&t": 0.5, "welding": 0.5},
+        "project_keywords": ["production", "assembly", "plant", "process", "efficiency", "defect", "machining", "line"],
+    },
+    # ================= ECE / EMBEDDED =================
+    "Electronics & Communication (ECE) Engineer": {
+        "required": {"vlsi": 0.9, "verilog": 0.9, "embedded c": 0.8, "pcb design": 0.8, "signal processing": 0.8, "matlab": 0.7},
+        "nice": {"vhdl": 0.6, "fpga": 0.7, "altium": 0.6, "arduino": 0.5, "raspberry pi": 0.5, "simulink": 0.6, "iot": 0.5},
+        "project_keywords": ["circuit", "antenna", "rf", "signal", "amplifier", "oscilloscope", "communication", "sensor"],
+    },
+    "Embedded Systems Engineer": {
+        "required": {"embedded c": 1.0, "microcontrollers": 0.9, "arduino": 0.8, "stm32": 0.8, "esp32": 0.8, "rtos": 0.7},
+        "nice": {"pcb design": 0.6, "iot": 0.7, "raspberry pi": 0.6, "can protocol": 0.5, "uart": 0.5, "spi": 0.5, "i2c": 0.5},
+        "project_keywords": ["embedded", "firmware", "sensor", "microcontroller", "robotics", "drone", "iot", "automation"],
+    },
+    # ================= EEE =================
+    "Electrical & Power (EEE) Engineer": {
+        "required": {"power systems": 1.0, "electrical machines": 0.9, "plc": 0.8, "scada": 0.8, "power electronics": 0.8, "matlab": 0.7},
+        "nice": {"simulink": 0.6, "etap": 0.6, "circuit design": 0.6, "control systems": 0.7, "solar": 0.5, "high voltage": 0.5},
+        "project_keywords": ["power", "transformer", "motor", "inverter", "grid", "substation", "relay", "solar", "ev"],
+    },
+    # ================= CIVIL =================
+    "Civil/Structural Engineer": {
+        "required": {"autocad": 0.9, "staad.pro": 0.9, "revit": 0.8, "structural analysis": 0.9, "concrete technology": 0.7},
+        "nice": {"etabs": 0.6, "sap2000": 0.6, "bim": 0.6, "surveying": 0.5, "construction management": 0.6, "quantity surveying": 0.5},
+        "project_keywords": ["structure", "bridge", "building", "foundation", "concrete", "steel", "site", "construction"],
+    },
+    # ================= CHEMICAL =================
+    "Chemical/Process Engineer": {
+        "required": {"aspen hysys": 0.9, "process simulation": 0.9, "heat transfer": 0.8, "mass transfer": 0.8, "reactor design": 0.8},
+        "nice": {"fluid mechanics": 0.6, "thermodynamics": 0.6, "gmp": 0.5, "p&id": 0.6, "matlab": 0.5, "safety": 0.5},
+        "project_keywords": ["process", "reactor", "distillation", "plant", "piping", "chemical", "production", "pilot"],
+    },
+    # ================= BUSINESS / NON-CORE =================
+    "Business Analyst / Product Manager": {
+        "required": {"requirement gathering": 0.9, "sql": 0.8, "excel": 0.8, "agile": 0.8, "jira": 0.7, "communication": 0.7},
+        "nice": {"power bi": 0.6, "tableau": 0.5, "scrum": 0.6, "brd": 0.5, "wireframing": 0.5, "stakeholder management": 0.6},
+        "project_keywords": ["product", "roadmap", "requirement", "sprint", "user story", "analytics", "kpi", "stakeholder"],
+    },
+    "Digital Marketing Specialist": {
+        "required": {"seo": 1.0, "google analytics": 0.9, "social media marketing": 0.8, "content marketing": 0.8, "digital marketing": 0.9},
+        "nice": {"google ads": 0.6, "meta ads": 0.5, "email marketing": 0.5, "copywriting": 0.5, "canva": 0.4, "crm": 0.5},
+        "project_keywords": ["campaign", "traffic", "conversion", "brand", "engagement", "lead", "seo", "social"],
+    },
+    "Finance / Accounting Analyst": {
+        "required": {"financial modeling": 0.9, "accounting": 0.9, "excel": 0.9, "tally": 0.7, "financial analysis": 0.9},
+        "nice": {"sap": 0.6, "taxation": 0.5, "auditing": 0.5, "power bi": 0.5, "sql": 0.5, "budgeting": 0.6},
+        "project_keywords": ["finance", "revenue", "budget", "forecast", "balance sheet", "invoice", "tax", "audit", "profit"],
+    },
+    "HR / Operations Manager": {
+        "required": {"recruitment": 0.9, "hr management": 0.9, "communication": 0.8, "onboarding": 0.7, "operations": 0.8},
+        "nice": {"payroll": 0.6, "employee engagement": 0.6, "excel": 0.6, "hris": 0.5, "supply chain": 0.5, "inventory": 0.5},
+        "project_keywords": ["hiring", "talent", "employee", "training", "logistics", "vendor", "process", "team"],
+    },
+}
+
+SKILL_ALIASES = {
+    "js": "javascript",
+    "node": "node.js",
+    "nodejs": "node.js",
+    "reactjs": "react",
+    "react.js": "react",
+    "postgres": "postgresql",
+    "pg": "postgresql",
+    "py": "python",
+    "k8s": "kubernetes",
+    "tf": "terraform",
+    "ml": "machine learning",
+    "dl": "deep learning",
+    "sklearn": "scikit-learn",
+    "powerbi": "power bi",
+    "gh actions": "github actions",
+    "rn": "react native",
+    "ts": "typescript",
+    "auto cad": "autocad",
+    "solid works": "solidworks",
+    "ansys workbench": "ansys",
+    "catia v5": "catia",
+    "creo parametric": "creo",
+    "staad": "staad.pro",
+    "etabs": "etabs",
+    "hysys": "aspen hysys",
+    "embedded": "embedded c",
+    "microcontroller": "microcontrollers",
+    "stm": "stm32",
+    "pcb": "pcb design",
+    "iot": "iot",
+    "plc programming": "plc",
+    "power system": "power systems",
+    "electrical machine": "electrical machines",
+    "digital marketing": "digital marketing",
+    "seo": "seo",
+    "ga4": "google analytics",
+    "ga": "google analytics",
+    "six sigma": "six sigma",
+    "qc": "quality control",
+    "qa": "quality control",
+    "pm": "product management",
+    "ba": "requirement gathering",
+    "financial modelling": "financial modeling",
+    "hr": "hr management",
+    "human resources": "hr management",
+}
+
+KNOWN_SKILLS = sorted({
+    *{s for r in ROLE_PROFILES.values() for s in r["required"]},
+    *{s for r in ROLE_PROFILES.values() for s in r["nice"]},
+    # Core software / data / cloud
+    "c", "c++", "c#", "java", "go", "rust", "php", "ruby", "scala", "r",
+    "mysql", "mongodb", "sqlite", "oracle", "dynamodb",
+    "html5", "css3", "sass", "bootstrap", "jquery",
+    "flask", "django", "spring", "express", "nestjs",
+    "docker", "kubernetes", "terraform", "ansible", "nginx",
+    "aws", "azure", "gcp", "firebase", "heroku", "vercel",
+    "git", "github", "gitlab", "bitbucket",
+    "jira", "confluence", "slack",
+    "linux", "bash", "shell",
+    "tensorflow", "pytorch", "keras", "opencv",
+    "hugging face", "langchain", "openai", "gemini",
+    "selenium", "cypress", "playwright", "jest", "junit", "testng",
+    "postman", "jmeter",
+    "power bi", "tableau", "looker", "matplotlib", "seaborn", "plotly",
+    "excel", "google sheets",
+    "graphql", "grpc", "websocket", "websockets",
+    "redis", "rabbitmq", "kafka", "celery",
+    "oauth", "jwt", "rest", "api", "authentication",
+    "cybersecurity", "network security", "penetration testing", "siem",
+    "wireshark", "burp suite", "owasp", "cryptography", "firewall", "soc",
+    # Mechanical / Manufacturing
+    "solidworks", "autocad", "catia", "ansys", "cad", "fea", "cfd",
+    "creo", "fusion 360", "gd&t", "3d printing", "matlab", "simulink",
+    "manufacturing", "lean manufacturing", "cnc", "quality control",
+    "six sigma", "kaizen", "production planning", "welding",
+    "thermodynamics", "fluid mechanics", "materials science", "robotics", "hvac",
+    # ECE / Embedded
+    "vlsi", "verilog", "vhdl", "fpga", "embedded c", "pcb design",
+    "signal processing", "altium", "arduino", "raspberry pi", "iot",
+    "microcontrollers", "stm32", "esp32", "rtos", "can protocol",
+    "uart", "spi", "i2c", "keil", "arm", "analog circuits", "digital electronics",
+    "rf", "antenna", "5g",
+    # EEE
+    "power systems", "electrical machines", "plc", "scada", "power electronics",
+    "etap", "circuit design", "control systems", "high voltage", "switchgear",
+    "solar", "ev", "proteus", "multisim", "drives",
+    # Civil
+    "staad.pro", "revit", "bim", "etabs", "sap2000", "structural analysis",
+    "surveying", "geotechnical", "concrete technology", "construction management",
+    "primavera", "quantity surveying",
+    # Chemical / Biotech
+    "aspen hysys", "process simulation", "heat transfer", "mass transfer",
+    "reactor design", "bioprocess", "pcr", "elisa", "bioinformatics", "gmp",
+    "chromatography", "p&id",
+    # Business / Finance / Marketing / HR
+    "requirement gathering", "agile", "scrum", "communication", "brd",
+    "wireframing", "stakeholder management", "user story",
+    "seo", "google analytics", "social media marketing", "content marketing",
+    "digital marketing", "google ads", "meta ads", "email marketing",
+    "copywriting", "canva", "crm",
+    "financial modeling", "accounting", "tally", "financial analysis",
+    "sap", "taxation", "auditing", "budgeting",
+    "recruitment", "hr management", "onboarding", "operations",
+    "payroll", "employee engagement", "hris", "supply chain", "inventory",
+})
