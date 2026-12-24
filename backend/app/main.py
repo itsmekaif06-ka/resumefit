@@ -26,3 +26,11 @@ app.include_router(history.router)
 @app.get("/api/health")
 def health():
     return {"status": "ok", "app": settings.app_name}
+
+@app.get("/")
+def root():
+    return {
+        "message": "ResumeFit API is running",
+        "docs": "/docs",
+        "health": "/api/health",
+    }
